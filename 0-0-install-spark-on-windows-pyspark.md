@@ -1,3 +1,5 @@
+https://gerardnico.com/db/spark/admin/local
+
 https://medium.com/@dvainrub/how-to-install-apache-spark-2-x-in-your-pc-e2047246ffc3  
 
 https://blog.sicara.com/get-started-pyspark-jupyter-guide-tutorial-ae2fe84f594f  
