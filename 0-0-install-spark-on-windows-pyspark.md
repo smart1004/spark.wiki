@@ -1,4 +1,5 @@
 https://gerardnico.com/db/spark/admin/local
+https://gerardnico.com/db/spark/pyspark/idea#install_spark
 
 https://medium.com/@dvainrub/how-to-install-apache-spark-2-x-in-your-pc-e2047246ffc3  
 
