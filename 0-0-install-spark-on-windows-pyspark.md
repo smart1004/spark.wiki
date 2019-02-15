@@ -14,3 +14,12 @@ https://medium.com/@GalarnykMichael/install-spark-on-windows-pyspark-4498a5d8d66
 나는 이것을 다운로드 했다
 spark-2.3.2-bin-hadoop2.7
 
+
+spark-2.2.0-bin-hadoop2.7
+
+HADOOP_HOME=D:\java\SPARK-~1.7
+D:\java\SPARK-~1.7\bin
+
+D:\java\spark-2.2.0-bin-hadoop2.7\
+HADOOP_HOME=D:\java\SPARK-~3.7
+D:\java\SPARK-~3.7\bin
