@@ -1,3 +1,7 @@
+https://dimajix.de/running-pyspark-on-anaconda-in-pycharm/?lang=en
+
+----
+
 https://gerardnico.com/db/spark/admin/local
 https://gerardnico.com/db/spark/pyspark/idea#install_spark
 
